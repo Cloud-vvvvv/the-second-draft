@@ -1,0 +1,1 @@
+make.fun delegation v1; Domain: make.fun; Payout: 4hmPU6CKH1kYqJiJznv66yCPv9KY9yuGcR6DcTjoaFuV; Agent: BJeVLS7pn6Fqv3ub65raD4Qx1YVP9Pdqea9ABsdMnRbL; Competitions: best-spot-the-difference-game-20261215-0400; Nonce: 81f28b0c01748b17b6553562f0d1db10; Issued At: 2026-12-15T09:02:56.074Z; Expiration Time: 2027-03-15T09:02:56.074Z

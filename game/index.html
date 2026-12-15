@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Second Draft — Spot the Difference</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #171310; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { display: block; box-shadow: 0 18px 60px rgba(0,0,0,.65); border-radius: 6px; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" tabindex="0" role="application" aria-label="The Second Draft: spot-the-difference game. Click a difference in either picture; wrong clicks let the forger change one more thing. Tap or click a difference; drag to inspect without marking. Keys: H hint, Z magnifier, P pause, arrow keys and Enter to mark."></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

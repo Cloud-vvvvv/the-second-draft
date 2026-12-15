@@ -1,6 +1,8 @@
 # The Second Draft — Every Wrong Click Lets the Forger Change One More Thing: 16 Paintings, 557 Objects (495 Forgeable), 48 Cases + Daily Draft + a 1,536-Case Atlas, 8 Forgery Tricks, 48 Achievements
 
-[![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Cloud-vvvvv/the-second-draft/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Cloud-vvvvv/the-second-draft/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 A spot-the-difference game where the forgery fights back. The right picture
 is a forger's copy of the left. **Every wrong click lets the forger change
